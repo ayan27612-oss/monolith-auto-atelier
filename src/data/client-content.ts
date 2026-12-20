@@ -52,6 +52,9 @@ export const site = {
     'https://wa.me/' + whatsappNumber + '?text=' +
     encodeURIComponent('Hi Monolith Auto Atelier — booking inquiry.'),
   email: 'studio@monolithautoatelier.example',
+  quoteHref:
+    'mailto:studio@monolithautoatelier.example?subject=' +
+    encodeURIComponent('Quote request — Monolith Auto Atelier'),
   hours: {
     summary: 'Tue–Sat 9:00 AM – 6:00 PM',
     note: 'By appointment only',
@@ -80,6 +83,7 @@ export const site = {
     blurb:
       'A luxury PPF, ceramic coating and paint correction studio on S Congress Ave in Austin — climate-controlled, dust-free, and by appointment only.',
     copyrightName: 'Monolith Auto Atelier',
+    credit: 'Concept showcase designed & built by Ayan Ali',
   },
 };
 
@@ -237,7 +241,7 @@ export const faqs: FaqItem[] = [
   {
     question: 'How do I book, and when are you open?',
     answer:
-      'We work by appointment only, Tuesday to Saturday, 9:00 AM to 6:00 PM. Send a booking inquiry by WhatsApp or phone and we will arrange your appointment window.',
+      'We work by appointment only, Tuesday to Saturday, 9:00 AM to 6:00 PM. Send a booking inquiry by phone or email and we will arrange your appointment window.',
   },
   {
     question: 'What warranty comes with the film?',

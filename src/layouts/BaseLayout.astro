@@ -143,8 +143,11 @@ const schema = {
         </div>
       </div>
       <div class="border-t border-line">
-        <p class="mx-auto w-full max-w-7xl px-4 py-5 text-sm text-steel sm:px-6 lg:px-8">
+        <p class="mx-auto w-full max-w-7xl px-4 pt-5 text-sm text-steel sm:px-6 lg:px-8">
           © {new Date().getFullYear()} {site.footer.copyrightName} · {site.addressLine}
+        </p>
+        <p class="mx-auto w-full max-w-7xl px-4 pt-1 pb-5 text-[12px] text-steel/70 sm:px-6 lg:px-8">
+          {site.footer.credit}
         </p>
       </div>
     </footer>
@@ -158,10 +161,10 @@ const schema = {
           Call now
         </a>
         <a
-          href={site.whatsappShortHref}
+          href={site.quoteHref}
           class="inline-flex min-h-[48px] items-center justify-center rounded-full bg-signal text-[15px] font-bold text-obsidian"
         >
-          Book on WhatsApp
+          Request a Quote
         </a>
       </div>
     </div>
