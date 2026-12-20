@@ -1,0 +1,20 @@
+{
+  "slug": "monolith-auto-atelier",
+  "businessName": "Monolith Auto Atelier",
+  "siteType": "landing-page",
+  "mode": "demo",
+  "primaryRoute": "/",
+  "studioCredit": false,
+  "revisionRound": 0,
+  "integrations": {
+    "whatsappCta": true,
+    "googleMapsEmbed": false,
+    "leadForm": "none",
+    "ga4Id": "",
+    "metaPixelId": ""
+  },
+  "allowedOutboundHosts": [],
+  "routes": [
+    "/"
+  ]
+}

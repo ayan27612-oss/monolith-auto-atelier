@@ -1,0 +1,40 @@
+{
+  "businessName": "Monolith Auto Atelier",
+  "category": "Luxury Paint Protection Film (PPF), Ceramic Coating & Paint Correction Studio",
+  "city": "Austin, TX, United States",
+  "address": "4120 S Congress Ave, Suite 104, Austin, TX 78745",
+  "phone": "+1 (512) 555-0194",
+  "whatsapp": "+1 (512) 555-0194",
+  "email": "studio@monolithautoatelier.example",
+  "hours": "Tue-Sat 9:00 AM - 6:00 PM (By Appointment Only)",
+  "googleRating": null,
+  "reviewCount": null,
+  "verifiedReviews": [
+    {
+      "text": "Brought my 911 in for full front PPF and two-stage correction. Every edge is tucked invisibly and the gloss under direct sunlight looks better than factory delivery.",
+      "author": "Marcus R."
+    },
+    {
+      "text": "Daniel walked me through paint readings panel by panel before touching the car. Zero shortcuts, spotless bay, worth every dollar.",
+      "author": "David K."
+    }
+  ],
+  "services": [
+    "Full-Body Self-Healing PPF ($5,500+)",
+    "Track Pack Front-End PPF ($2,100+)",
+    "9H Ceramic Coating & Hydrophobic Sealant ($1,250+)",
+    "Multi-Stage Paint Correction ($850+)",
+    "Wheel & Brake Caliper Ceramic Protection"
+  ],
+  "ownerInfo": "Daniel Mercer (Lead Paint Correction Specialist); team includes Certified PPF Installers",
+  "socialLinks": [],
+  "observedGaps": [
+    "Appointment-only studio (Tue-Sat 9:00 AM - 6:00 PM) with a booking inquiry CTA as the visual direction, but no booking link, lead form, or deposit process was provided in the intake notes",
+    "Only two customer reviews were provided in the intake notes, with no Google rating, review count, or Google Business Profile link",
+    "No logo, studio/car photos, social links, or domain preference were provided in the intake notes",
+    "Starting prices were provided for four services ($5,500+, $2,100+, $1,250+, $850+), but no price was provided for Wheel & Brake Caliper Ceramic Protection"
+  ],
+  "recommendedSiteType": "landing-page",
+  "recommendedPriceInr": 24999,
+  "recommendedPriceUsd": 1200
+}

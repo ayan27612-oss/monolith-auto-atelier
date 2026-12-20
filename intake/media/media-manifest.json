@@ -1,0 +1,116 @@
+[
+  {
+    "filename": "1000026970.webp",
+    "originalName": "1000026970.png",
+    "type": "image",
+    "width": 1600,
+    "height": 854,
+    "aspectRatio": 1.8735,
+    "orientation": "landscape",
+    "fileSizeKb": 121.65,
+    "fileSizeMb": 0.12,
+    "hasTransparency": false,
+    "dominantColors": [
+      "#676C6E",
+      "#3F4347",
+      "#181B1F"
+    ],
+    "suggestedRole": "hero-candidate",
+    "poster": null
+  },
+  {
+    "filename": "1000026971.webp",
+    "originalName": "1000026971.png",
+    "type": "image",
+    "width": 1174,
+    "height": 1600,
+    "aspectRatio": 0.7338,
+    "orientation": "portrait",
+    "fileSizeKb": 111.22,
+    "fileSizeMb": 0.11,
+    "hasTransparency": false,
+    "dominantColors": [
+      "#DADEDF",
+      "#2E2E30",
+      "#414346"
+    ],
+    "suggestedRole": "portrait-candidate",
+    "poster": null
+  },
+  {
+    "filename": "1000026972.webp",
+    "originalName": "1000026972.png",
+    "type": "image",
+    "width": 1600,
+    "height": 1159,
+    "aspectRatio": 1.3805,
+    "orientation": "landscape",
+    "fileSizeKb": 167.41,
+    "fileSizeMb": 0.16,
+    "hasTransparency": false,
+    "dominantColors": [
+      "#4E5869",
+      "#626D80",
+      "#364258"
+    ],
+    "suggestedRole": "hero-candidate",
+    "poster": null
+  },
+  {
+    "filename": "1000026973.webp",
+    "originalName": "1000026973.png",
+    "type": "image",
+    "width": 1600,
+    "height": 1187,
+    "aspectRatio": 1.3479,
+    "orientation": "landscape",
+    "fileSizeKb": 138.72,
+    "fileSizeMb": 0.14,
+    "hasTransparency": false,
+    "dominantColors": [
+      "#3F3E3C",
+      "#191B1D",
+      "#79746F"
+    ],
+    "suggestedRole": "hero-candidate",
+    "poster": null
+  },
+  {
+    "filename": "1000026974.mp4",
+    "originalName": "1000026974.mp4",
+    "type": "video",
+    "width": 1280,
+    "height": 720,
+    "aspectRatio": 1.7778,
+    "orientation": "landscape",
+    "fileSizeKb": 2412.15,
+    "fileSizeMb": 2.36,
+    "hasTransparency": false,
+    "dominantColors": [
+      "#0C0C0C",
+      "#4A484E",
+      "#101011"
+    ],
+    "suggestedRole": "video",
+    "poster": "1000026974-poster.webp"
+  },
+  {
+    "filename": "1000026975.webp",
+    "originalName": "1000026975.png",
+    "type": "image",
+    "width": 1600,
+    "height": 1327,
+    "aspectRatio": 1.2057,
+    "orientation": "landscape",
+    "fileSizeKb": 63.12,
+    "fileSizeMb": 0.06,
+    "hasTransparency": true,
+    "dominantColors": [
+      "#000000",
+      "#181A1D",
+      "#4D5053"
+    ],
+    "suggestedRole": "logo",
+    "poster": null
+  }
+]

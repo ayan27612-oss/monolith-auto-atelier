@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 88px;
+  overflow-x: clip;
+}
+
+body {
+  overflow-x: clip;
+}
+
+::selection {
+  background: #e8a33d;
+  color: #0a0c0e;
+}
+
+:focus-visible {
+  outline: 3px solid #e8a33d;
+  outline-offset: 3px;
+}
